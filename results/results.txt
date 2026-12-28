@@ -1,0 +1,4 @@
+ERROR  3
+INFO   2
+WARN   1
+Top error: database timeout
